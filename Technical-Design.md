@@ -1,0 +1,2 @@
+- JavaFX Standalone Application
+- JAR file with OS-specific scripts for Windows, MAC OS, and Linux
