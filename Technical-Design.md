@@ -1,2 +1,3 @@
 - JavaFX Standalone Application
 - JAR file with OS-specific scripts for Windows, MAC OS, and Linux
+- SCADinspect-core (command-line variant) and SCADinspect (gui client with SCADinspect-core included) and 
