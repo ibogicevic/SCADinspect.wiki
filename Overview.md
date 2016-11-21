@@ -1,0 +1,2 @@
+- Buttons: Open Project, Close Project, Refresh Analysis
+- When the users opens a project, an analysis is automatically started
